@@ -337,6 +337,7 @@
         }
     ],
     "PrimarySets": [
+        "nau",
         "trk",
         "mbc",
         "fra",
@@ -356,8 +357,8 @@
         "pio",
         "fdn",
         "dsk",
-        "mb2",
         "blb",
+        "mb2",
         "mh3",
         "otj",
         "mkm",

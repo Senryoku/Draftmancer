@@ -1729,6 +1729,15 @@
         "fullName": "Multiverse Legends",
         "icon": "img/sets/mul.svg"
     },
+    "nac": {
+        "code": "nac",
+        "fullName": "Nauctis: The Sunken Realm Commander",
+        "block": "Commander"
+    },
+    "nau": {
+        "code": "nau",
+        "fullName": "Nauctis: The Sunken Realm"
+    },
     "ncc": {
         "code": "ncc",
         "fullName": "New Capenna Commander",
@@ -1945,6 +1954,10 @@
         "fullName": "Breaking News",
         "block": "Outlaws of Thunder Junction",
         "icon": "img/sets/otp.svg"
+    },
+    "ounk": {
+        "code": "ounk",
+        "fullName": "Black Lotus Unknown Planechase"
     },
     "ovnt": {
         "code": "ovnt",
@@ -3369,7 +3382,7 @@
     },
     "punk": {
         "code": "punk",
-        "fullName": "Black Lotus Unknown Planechase",
+        "fullName": "Prismatic Pride",
         "icon": "img/sets/punk.svg"
     },
     "purl": {
@@ -3683,6 +3696,10 @@
         "fullName": "March of the Machine Substitute Cards",
         "icon": "img/sets/smom.svg"
     },
+    "smsh": {
+        "code": "smsh",
+        "fullName": "Marvel Super Heroes Substitute Cards"
+    },
     "snc": {
         "code": "snc",
         "fullName": "Streets of New Capenna",
@@ -3772,6 +3789,10 @@
         "fullName": "Stronghold",
         "block": "Tempest",
         "icon": "img/sets/sth.svg"
+    },
+    "stla": {
+        "code": "stla",
+        "fullName": "Avatar: The Last Airbender Substitute Cards"
     },
     "stx": {
         "code": "stx",
@@ -3998,11 +4019,6 @@
         "code": "ttdc",
         "fullName": "Tarkir: Dragonstorm Commander Tokens",
         "icon": "img/sets/ttdc.svg"
-    },
-    "ttrc": {
-        "code": "ttrc",
-        "fullName": "Star Trek Commander Tokens",
-        "block": "Commander"
     },
     "tund": {
         "code": "tund",
